@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "ConceptBot is accepted for publication in Biomimetic Intelligence and Robotics (BIROB). Please cite the arXiv preprint in preferred-citation until final publication metadata are available."
+message: "If you use ConceptBot, please cite the journal article listed below."
 type: software
 title: "ConceptBot"
 authors:
@@ -20,7 +20,7 @@ url: "https://alessandro-leanza.github.io/projects/conceptbot/"
 license: Apache-2.0
 preferred-citation:
   type: article
-  title: "ConceptBot: Knowledge-Graph–Grounded Commonsense for Task Decomposition in LLM Robot Planning"
+  title: "ConceptBot: Knowledge-graph-grounded commonsense for task decomposition in LLM robot planning"
   authors:
     - family-names: Leanza
       given-names: Alessandro
@@ -34,6 +34,8 @@ preferred-citation:
       given-names: Loris
     - family-names: Spahiu
       given-names: Blerina
-  journal: "arXiv preprint arXiv:2509.00570"
-  year: 2025
-  url: "https://arxiv.org/abs/2509.00570"
+  journal: "Biomimetic Intelligence and Robotics"
+  year: 2026
+  start: "100381"
+  doi: "10.1016/j.birob.2026.100381"
+  url: "https://doi.org/10.1016/j.birob.2026.100381"
