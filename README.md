@@ -2,10 +2,9 @@
 
 **Knowledge-Graph–Grounded Commonsense for Task Decomposition in LLM Robot Planning**
 
-[Project Page](https://alessandro-leanza.github.io/projects/conceptbot/) · [Paper](https://arxiv.org/abs/2509.00570) · [Code](https://github.com/alessandro-leanza/ConceptBot)
+[Project Page](https://alessandro-leanza.github.io/projects/conceptbot/) · [Journal article](https://doi.org/10.1016/j.birob.2026.100381) · [Preprint](https://arxiv.org/abs/2509.00570) · [Code](https://github.com/alessandro-leanza/ConceptBot)
 
-**Accepted for publication in [Biomimetic Intelligence and Robotics (BIROB)](https://www.sciencedirect.com/journal/biomimetic-intelligence-and-robotics).** The arXiv preprint is available below;
-the citation will be updated when the final publication metadata become available.
+Published in *Biomimetic Intelligence and Robotics* (2026), article 100381. [DOI 10.1016/j.birob.2026.100381](https://doi.org/10.1016/j.birob.2026.100381).
 
 ConceptBot combines large language model reasoning with ConceptNet commonsense
 knowledge for ambiguity-aware and risk-aware task-level robot planning.
@@ -237,18 +236,16 @@ The demo still needs OpenAI access for uncached model calls.
 
 ## Citation
 
-Use the **arXiv/preprint** citation below. [`CITATION.cff`](CITATION.cff) provides
-GitHub's “Cite this repository” metadata and identifies the preprint as the
-preferred citation. This preprint citation is provisional while the accepted
-Biomimetic Intelligence and Robotics paper awaits final publication metadata. No final DOI, volume, issue, or pages
-are asserted.
+Please cite the [journal article](https://doi.org/10.1016/j.birob.2026.100381). GitHub uses the same reference in [CITATION.cff](CITATION.cff).
 
 ```bibtex
-@article{leanza2025conceptbot,
-  title={ConceptBot: Knowledge-Graph--Grounded Commonsense for Task Decomposition in LLM Robot Planning},
+@article{leanza2026conceptbot,
+  title={{ConceptBot}: Knowledge-graph-grounded commonsense for task decomposition in {LLM} robot planning},
   author={Leanza, Alessandro and Moroncelli, Angelo and Vizzari, Giuseppe and Braghin, Francesco and Roveda, Loris and Spahiu, Blerina},
-  journal={arXiv preprint arXiv:2509.00570},
-  year={2025}
+  journal={Biomimetic Intelligence and Robotics},
+  year={2026},
+  pages={100381},
+  doi={10.1016/j.birob.2026.100381}
 }
 ```
 
